@@ -1,0 +1,54 @@
+button{
+    width: 3em;
+    height: 3em;
+    border:  none;
+    font-size: 1.5em;
+    border-radius: 1em;
+    margin: 0.3em;
+}
+
+button:hover{
+    cursor: pointer;
+}
+
+.fundo{
+    background-color: black;
+    border-radius: 1em;
+}
+
+.btnAC{
+    background-color: #6495ED;
+    color: aliceblue;
+}
+
+.btnoperacoes{
+    background-color: #B0C4DE;
+    color: white;
+}
+.btnporc{
+    background-color: #6495ED;
+    color: aliceblue;
+}
+.btnC{
+    background-color: #6495ED;
+    color: aliceblue;
+}
+
+.btnnumber{
+    background-color: #778899;
+}
+
+.btnigual{
+    background-color: Pink;
+}
+
+.visor{
+    color: white;
+    display: flex;
+    justify-content: flex-end;
+    margin-right: 1.5em;
+    font-size: 3em;
+}
+.btnvir{
+    background-color: pink;
+}
